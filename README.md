@@ -1,99 +1,145 @@
 # 🎓 AI-Based Automatic Timetable Generator
 
-An intelligent timetable generation system that automatically creates conflict-free academic schedules using Artificial Intelligence and Constraint Satisfaction techniques. This application minimizes manual effort while ensuring efficient scheduling for departments, faculty members, classrooms, and laboratory sessions.
+## 📌 Overview
 
-## 📌 Project Overview
+The AI-Based Automatic Timetable Generator is an AI-powered academic scheduling application developed using **Python** and **Streamlit**. The system automatically generates conflict-free timetables by considering faculty availability, subject allocation, classroom scheduling, and laboratory sessions using Constraint Satisfaction techniques.
 
-The AI-Based Automatic Timetable Generator is designed to automate the complex process of timetable scheduling in educational institutions. It generates optimized timetables by considering various academic constraints, ensuring that faculty schedules, classroom allocations, and laboratory sessions do not conflict.
+The project aims to reduce the manual effort involved in timetable creation while ensuring optimized, efficient, and error-free scheduling for educational institutions.
+
+---
 
 ## ✨ Features
 
-- 🤖 AI-powered timetable generation
-- 📅 Automatic conflict-free scheduling
-- 👨‍🏫 Faculty management
-- 📚 Subject management
-- 🏫 Classroom allocation
-- 🧪 Laboratory scheduling
-- 🔍 Teacher timetable search
-- 📤 Export timetable to CSV
-- 🔄 Regenerate timetable instantly
-- 📱 Simple and user-friendly interface
+### 👨‍🏫 Faculty Management
+- Add Faculty Details
+- Manage Faculty Information
+- Subject Allocation
+- Workload Management
+
+### 📚 Subject Management
+- Add & Manage Subjects
+- Department-wise Subject Allocation
+- Laboratory Subject Support
+- Period Management
+
+### 🤖 AI Timetable Generation
+- Automatic Timetable Creation
+- Constraint Satisfaction Algorithm
+- Conflict-Free Scheduling
+- Intelligent Time Slot Allocation
+
+### 🏫 Classroom & Laboratory Management
+- Classroom Allocation
+- Laboratory Scheduling
+- Continuous Lab Period Allocation
+- Resource Management
+
+### 🔍 Timetable Search & Export
+- Teacher Timetable Search
+- Department-wise Timetable
+- Export Timetable to CSV
+- Regenerate Timetable
+
+### 🎨 User Interface
+- Interactive Streamlit Dashboard
+- Responsive Design
+- Easy Navigation
+- User-Friendly Interface
+
+---
 
 ## 🛠️ Technologies Used
 
 - Python
 - Streamlit
-- Pandas
 - SQLite
+- Pandas
 - JSON
-- Constraint Satisfaction Algorithm (CSP)
+- Constraint Satisfaction Problem (CSP)
+
+---
 
 ## 📂 Project Structure
 
-```
+```text
 AI-Timetable-System/
-│
 ├── app.py
 ├── database.db
-├── requirements.txt
 ├── data/
-├── screenshots/
 ├── assets/
+├── screenshots/
+├── requirements.txt
 └── README.md
 ```
 
-## 🚀 Installation
+---
 
-### Clone the repository
+## 📸 Screenshots
+
+> Add your project screenshots here.
+
+---
+
+## ⚙️ Installation
+
+### Clone Repository
 
 ```bash
 git clone https://github.com/Tharshini-K/AI-Timetable-System.git
 ```
 
-### Navigate to the project
+### Navigate to Project
 
 ```bash
 cd AI-Timetable-System
 ```
 
-### Install dependencies
+### Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Run the application
+### Run Application
 
 ```bash
 streamlit run app.py
 ```
 
-## 📸 Screenshots
+---
 
-Add screenshots of the following pages:
+## 🎯 Objectives
 
-- Home Page
-- Faculty Management
-- Subject Management
-- Generated Timetable
-- Teacher Search
-- Export Feature
+- Automate timetable generation
+- Eliminate scheduling conflicts
+- Reduce manual effort in academic scheduling
+- Optimize faculty and classroom allocation
+- Improve institutional efficiency through AI
 
-## 🎯 Future Enhancements
+---
 
-- Multi-department scheduling
-- Cloud database integration
-- Authentication system
-- PDF timetable export
-- Mobile application support
-- AI-based timetable optimization
+## 🚀 Future Enhancements
 
-## 👩‍💻 Developer
+- Multi-Department Scheduling
+- AI-Based Timetable Optimization
+- PDF Timetable Export
+- User Authentication
+- Cloud Database Integration
+- Mobile Application Support
+- Notification System
+
+---
+
+## 👨‍💻 Developer
 
 **Tharshini K**
 
-B.Sc Artificial Intelligence & Machine Learning
+B.Sc. Artificial Intelligence and Machine Learning
 
-## ⭐ Support
+**GitHub:** https://github.com/Tharshini-K
 
-If you found this project helpful, please consider giving it a ⭐ on GitHub.
+---
+
+## 📜 License
+
+This project is developed for educational and academic purposes.
