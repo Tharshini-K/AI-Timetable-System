@@ -1,4 +1,4 @@
-# 🎓 AI-Based Automatic Timetable Generator
+-# 🎓 AI-Based Automatic Timetable Generator
 
 ## 📌 Overview
 
@@ -76,7 +76,9 @@ AI-Timetable-System/
 
 ## 📸 Screenshots
 
-> Add your project screenshots here.
+<img width="894" height="907" alt="Screenshot 2025-09-15 192012" src="https://github.com/user-attachments/assets/50bb4360-09fa-470e-ab0f-4044c6d01d8a" />
+<img width="879" height="697" alt="Screenshot 2025-09-07 170208" src="https://github.com/user-attachments/assets/221a4802-1d51-4c50-ae47-55a39eb974ed" />
+<img width="881" height="830" alt="Screenshot 2025-09-07 165434" src="https://github.com/user-attachments/assets/75212b87-8d0d-4fb2-b500-b32f16621150" />
 
 ---
 
