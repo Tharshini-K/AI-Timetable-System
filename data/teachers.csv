@@ -1,0 +1,4 @@
+﻿teacher_name,subject,available_days
+alice,"math,physics","Monday,Tuesday,Wednesday"
+bob,english,"Monday,Friday"
+carol,"science,math","Tuesday,Thursday "

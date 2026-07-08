@@ -1,0 +1,102 @@
+{
+  "II AIML A": [
+    {
+      "subject": "PYTHON",
+      "teacher": "PR",
+      "slots": 4,
+      "lab": false
+    },
+    {
+      "subject": "OS",
+      "teacher": "RH",
+      "slots": 4,
+      "lab": false
+    },
+    {
+      "subject": "SE",
+      "teacher": "SUBHA MAM",
+      "slots": 4,
+      "lab": false
+    },
+    {
+      "subject": "ENGLISH ",
+      "teacher": "AD",
+      "slots": 4,
+      "lab": false
+    },
+    {
+      "subject": "FUZZY",
+      "teacher": "AK",
+      "slots": 5,
+      "lab": false
+    },
+    {
+      "subject": "SE LAB",
+      "teacher": "SUBHA MAM",
+      "slots": 2,
+      "lab": true
+    },
+    {
+      "subject": "PYTHON LAB",
+      "teacher": "PR",
+      "slots": 2,
+      "lab": true
+    },
+    {
+      "subject": "MATHS",
+      "teacher": "TD",
+      "slots": 5,
+      "lab": false
+    }
+  ],
+  "II AIML B": [
+    {
+      "subject": "PYTHON",
+      "teacher": "UP",
+      "slots": 4,
+      "lab": false
+    },
+    {
+      "subject": "OS",
+      "teacher": "RH",
+      "slots": 4,
+      "lab": false
+    },
+    {
+      "subject": "SE ",
+      "teacher": "PK",
+      "slots": 4,
+      "lab": false
+    },
+    {
+      "subject": "ANN",
+      "teacher": "PK",
+      "slots": 5,
+      "lab": false
+    },
+    {
+      "subject": "MATHS",
+      "teacher": "TD",
+      "slots": 5,
+      "lab": false
+    },
+    {
+      "subject": "ENGLISH",
+      "teacher": "AD",
+      "slots": 4,
+      "lab": false
+    },
+    {
+      "subject": "SE LAB",
+      "teacher": "PK",
+      "slots": 2,
+      "lab": true
+    },
+    {
+      "subject": "PYTHON LAB",
+      "teacher": "UP",
+      "slots": 2,
+      "lab": true
+    }
+  ]
+}
